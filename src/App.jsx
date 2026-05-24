@@ -396,7 +396,6 @@ function Hero({ compact = false, title = 'Premium Event Management & AV Rentals 
     <section className={`${bg} relative flex min-h-[88vh] overflow-hidden pt-16 sm:min-h-[92vh] sm:pt-24`}>
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,0.92)_0%,rgba(0,0,0,0.72)_42%,rgba(0,0,0,0.34)_100%)]" />
       <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black to-transparent" />
-      <div className="absolute left-0 top-0 h-full w-2 bg-red-600" />
       <div className="container-page relative z-10 flex w-full items-center py-12 sm:py-16">
         <Reveal>
           <div className="max-w-4xl">
@@ -581,7 +580,6 @@ function SignatureExperiences() {
 function ProductionStack() {
   return (
     <section className="relative overflow-hidden bg-white py-16 text-black sm:py-24">
-      <div className="absolute left-0 top-0 h-full w-2 bg-red-600" />
       <div className="container-page grid gap-12 lg:grid-cols-[0.86fr_1.14fr] lg:items-start">
         <Reveal>
           <div className="sticky top-28">
