@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#050505"/>
+  <path d="M12 6 52 29 12 52V36l20-7-20-8z" fill="#f2233d"/>
+  <path d="M20 48 52 29 20 10v11l15 8-15 8z" fill="#b80f24" opacity=".55"/>
+  <text x="30" y="39" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="24" fill="#fff">I</text>
+</svg>

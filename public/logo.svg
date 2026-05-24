@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 100" role="img" aria-labelledby="title">
+  <title>Icon Events Management</title>
+  <rect width="520" height="100" fill="#050505"/>
+  <path d="M20 8 95 50 20 92V68l38-18-38-18z" fill="#f2233d"/>
+  <path d="M31 88 95 50 31 12v20l34 18-34 18z" fill="#b90f24" opacity=".65"/>
+  <text x="64" y="64" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#fff">Icon</text>
+  <text x="114" y="63" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#fff">Events Management</text>
+</svg>

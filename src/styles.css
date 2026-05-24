@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  color: #f8f8f8;
+  background: #070707;
+  font-family: "Inter", system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --red: #e91d36;
+  --red-dark: #9d1022;
+  --ink: #070707;
+  --paper: #f7f4ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(233, 29, 54, 0.16), transparent 28rem),
+    radial-gradient(circle at 90% 30%, rgba(255, 255, 255, 0.08), transparent 20rem),
+    #070707;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.glass-nav {
+  background: linear-gradient(90deg, rgba(7, 7, 7, 0.9), rgba(7, 7, 7, 0.62));
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.red-gradient {
+  background: linear-gradient(135deg, #ff304d, #b70f25);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.section-pattern {
+  background-image:
+    linear-gradient(rgba(7, 7, 7, 0.82), rgba(7, 7, 7, 0.92)),
+    radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.14) 1px, transparent 0);
+  background-size: auto, 28px 28px;
+}
+
+.card-glow {
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.22);
+  transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+}
+
+.card-glow:hover {
+  border-color: rgba(233, 29, 54, 0.6);
+  box-shadow: 0 22px 80px rgba(233, 29, 54, 0.16);
+  transform: translateY(-4px);
+}
+
+.hero-bg {
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.18)),
+    url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=2400&q=84');
+  background-position: center 42%;
+  background-size: cover;
+}
+
+.event-bg {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.85)),
+    url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=2200&q=82');
+  background-position: center;
+  background-size: cover;
+}
+
+.rentals-bg {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.86)),
+    url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=2200&q=82');
+  background-position: center;
+  background-size: cover;
+}
+
+.gallery-img {
+  aspect-ratio: 4 / 3;
+}
+
+.container-page {
+  width: min(1180px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.rental-row {
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.06);
+}
+
+.story-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #e91d36, transparent);
+  transform: translateX(-100%);
+  transition: transform 600ms ease;
+}
+
+.story-card:hover::after {
+  transform: translateX(100%);
+}
+
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .container-page {
+    width: min(100% - 24px, 1180px);
+  }
+
+  .hero-bg {
+    background-image:
+      linear-gradient(90deg, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.72)),
+      url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=78');
+    background-position: 58% center;
+  }
+
+  .event-bg,
+  .rentals-bg {
+    background-position: 58% center;
+  }
+
+  .animate-marquee {
+    animation-duration: 36s;
+  }
+}
+
+@media (max-width: 380px) {
+  .container-page {
+    width: min(100% - 20px, 1180px);
+  }
+}
